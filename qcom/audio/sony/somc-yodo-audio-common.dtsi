@@ -64,7 +64,7 @@
 		cirrus,boost-ipk-milliamp = <3500>;
 		cirrus,hiber-enable;
 		cirrus,fw-id-remap = <0x1400D0>;
-		cirrus,f0-default = <2768896>;
+		cirrus,f0-default = "", "*@";
 		cirrus,f0-min = <2605056>;
 		cirrus,f0-max = <2932736>;
 		cirrus,redc-default = <355821>;
