@@ -1825,7 +1825,7 @@
 		config {
 			pins = "gpio75";
 			drive-strength = <2>;
-			bias-pull-down;
+			bias-pull-up;
 			input-enable;
 		};
 	};
@@ -2351,8 +2351,7 @@
 		config {
 			pins = "gpio121";
 			drive-strength = <2>;
-			bias-pull-down;
-			input-enable;
+			bias-disable;
 		};
 	};
 
@@ -2360,14 +2359,13 @@
 	sm_gpio_122: sm_gpio_122 {
 		mux {
 			pins = "gpio122";
-			function = "gpio";
+			function = "i2s1_data0";
 		};
 
 		config {
 			pins = "gpio122";
 			drive-strength = <2>;
-			bias-pull-down;
-			input-enable;
+			bias-disable;
 		};
 	};
 
@@ -2375,14 +2373,13 @@
 	sm_gpio_123: sm_gpio_123 {
 		mux {
 			pins = "gpio123";
-			function = "gpio";
+			function = "i2s1_ws";
 		};
 
 		config {
 			pins = "gpio123";
 			drive-strength = <2>;
-			bias-pull-down;
-			input-enable;
+			bias-disable;
 		};
 	};
 
