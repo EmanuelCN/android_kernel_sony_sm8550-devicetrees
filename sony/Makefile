@@ -1,5 +1,5 @@
-KALAMA_BASE_DTB += ../qcom/kalama.dtb ../qcom/kalama-v2.dtb
-KALAMA_APQ_BASE_DTB += ../qcom/kalamap.dtb ../qcom/kalamap-v2.dtb
+KALAMA_BASE_DTB += ../qcom/kalama.dtb ../qcom/kalama-v2.dtb ../qcom/kalama-sg.dtb
+KALAMA_APQ_BASE_DTB += ../qcom/kalamap.dtb ../qcom/kalamap-v2.dtb ../qcom/kalamap-sg.dtb
 
 ifeq ($(CONFIG_MACH_SONY_PDX234),y)
 SOMC_KALAMA_BOARDS += \
