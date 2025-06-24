@@ -1,4 +1,5 @@
 #include <dt-bindings/msm-camera.h>
+#include "../kalama-camera.dtsi"
 
 &soc {
 	cam_pmic0_cs: cam_pmic0_cs {
@@ -420,5 +421,17 @@
 			};
 		};
 	};
+};
+
+&cam_csiphy_tpg13 {
+    status = "disabled";
+};
+
+&cam_csiphy_tpg14 {
+    status = "disabled";
+};
+
+&cam_csiphy_tpg15 {
+    status = "disabled";
 };
 
