@@ -291,6 +291,10 @@
 	status = "okay";
 };
 
+&pm8010m_l4 {
+    status = "disabled";
+};
+
 &pm8010m_l5 {
 	regulator-min-microvolt = <2900000>;
 	regulator-max-microvolt = <2900000>;
