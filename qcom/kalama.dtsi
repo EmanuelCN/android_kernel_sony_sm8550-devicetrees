@@ -76,12 +76,12 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_0>;
 			L2_0: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 
 				L3_0: l3-cache {
-					compatible = "arm,arch-cache";
+					compatible = "cache";
 					cache-level = <3>;
 				};
 			};
@@ -102,9 +102,9 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_1>;
 			L2_1: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 			};
 		};
 
@@ -139,9 +139,9 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_3>;
 			L2_3: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 			};
 		};
 
@@ -160,9 +160,9 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_4>;
 			L2_4: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 
 			};
 		};
@@ -182,9 +182,9 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_5>;
 			L2_5: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 			};
 		};
 
@@ -203,9 +203,9 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_6>;
 			L2_6: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 			};
 		};
 
@@ -224,9 +224,9 @@
 			#cooling-cells = <2>;
 			next-level-cache = <&L2_7>;
 			L2_7: l2-cache {
-			      compatible = "arm,arch-cache";
-			      cache-level = <2>;
-			      next-level-cache = <&L3_0>;
+				compatible = "cache";
+				cache-level = <2>;
+				next-level-cache = <&L3_0>;
 			};
 		};
 
