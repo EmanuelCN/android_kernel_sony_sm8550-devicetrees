@@ -1,3 +1,7 @@
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+dtbo-y += kalama/kalama-dsp.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_PINEAPPLE), y)
 ifeq ($(CONFIG_ARCH_QTI_VM), y)
 dtbo-y += pineapple/pineapple-dsp-trustedvm.dtbo
