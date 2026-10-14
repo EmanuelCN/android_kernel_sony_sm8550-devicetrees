@@ -3411,6 +3411,7 @@
 #include "kalama-mhi.dtsi"
 #include "msm-rdbg.dtsi"
 #include "kalama-thermal.dtsi"
+#include "kalama-walt.dtsi"
 #include "kalama-gdsc.dtsi"
 #include "../sony/kalama-yodo-thermal.dtsi"
 
