@@ -3305,6 +3305,15 @@
 	};
 };
 
+/* Battery current limits of the PM8550B BCL, in mA, as on the stock firmware */
+&ibat_lvl0 {
+	temperature = <9000>;
+};
+
+&ibat_lvl1 {
+	temperature = <10000>;
+};
+
 &sdhc_2 {
 	/* forbid SDR104 */
 	sdhci-caps-mask = <0x2 0x0>;
