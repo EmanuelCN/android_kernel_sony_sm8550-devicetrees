@@ -1,6 +1,7 @@
 #include "kalama-sde.dtsi"
 #include "kalama-sde-display-common.dtsi"
 #include <dt-bindings/clock/qcom,dispcc-kalama.h>
+#include <dt-bindings/pinctrl/qcom,pmic-gpio.h>
 
 &pm8550_gpios {
 	display_panel_avdd_default: display_panel_avdd_default {
@@ -10,7 +11,7 @@
 		output-enable;
 		bias-disable;
 		power-source = <1>;
-		qcom,drive-strength = <3>;
+		qcom,drive-strength = <PMIC_GPIO_STRENGTH_HIGH>;
 	};
 };
 
