@@ -13,7 +13,15 @@
 	status = "ok";
 };
 
+&pm8550vs_c_temp_alarm {
+	status = "ok";
+};
+
 &pm8550ve_f {
+	status = "ok";
+};
+
+&pm8550ve_f_temp_alarm {
 	status = "ok";
 };
 
