@@ -231,6 +231,15 @@
 };
 
 &pmk8550_vadc {
+	pmk8550_xo_therm {
+		reg = <PMK8550_ADC5_GEN3_AMUX_THM1_XO_THERM_100K_PU>;
+		label = "pmk8550_xo_therm";
+		qcom,ratiometric;
+		qcom,hw-settle-time = <200>;
+		qcom,pre-scaling = <1 1>;
+		qcom,adc-tm-type = <1>;
+	};
+
 	pm8550_msm_therm {
 		reg = <PM8550_ADC5_GEN3_AMUX_THM1_100K_PU>;
 		label = "pm8550_msm_therm";
@@ -307,6 +316,72 @@
 	pm8550b_ichg_fb {
 		reg = <PM8550B_ADC5_GEN3_ICHG_FB>;
 		label = "pm8550b_ichg_fb";
+	};
+
+	pm8550b_offset_ref {
+		reg = <PM8550B_ADC5_GEN3_OFFSET_REF>;
+		label = "pm8550b_offset_ref";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550b_vref_1p25 {
+		reg = <PM8550B_ADC5_GEN3_1P25VREF>;
+		label = "pm8550b_vref_1p25";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550b_die_temp {
+		reg = <PM8550B_ADC5_GEN3_DIE_TEMP>;
+		label = "pm8550b_die_temp";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550b_lite_die_temp {
+		reg = <PM8550B_ADC5_GEN3_TEMP_ALARM_LITE>;
+		label = "pm8550b_lite_die_temp";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550b_vph_pwr {
+		reg = <PM8550B_ADC5_GEN3_VPH_PWR>;
+		label = "pm8550b_vph_pwr";
+		qcom,pre-scaling = <1 3>;
+	};
+
+	pm8550b_vbat_sns_qbg {
+		reg = <PM8550B_ADC5_GEN3_VBAT_SNS_QBG>;
+		label = "pm8550b_vbat_sns_qbg";
+		qcom,pre-scaling = <1 3>;
+	};
+
+	pm8550vs_c_die_temp {
+		reg = <PM8550VX_ADC5_GEN3_DIE_TEMP(2)>;
+		label = "pm8550vs_c_die_temp";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550vs_d_die_temp {
+		reg = <PM8550VX_ADC5_GEN3_DIE_TEMP(3)>;
+		label = "pm8550vs_d_die_temp";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550vs_e_die_temp {
+		reg = <PM8550VX_ADC5_GEN3_DIE_TEMP(4)>;
+		label = "pm8550vs_e_die_temp";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550vs_g_die_temp {
+		reg = <PM8550VX_ADC5_GEN3_DIE_TEMP(6)>;
+		label = "pm8550vs_g_die_temp";
+		qcom,pre-scaling = <1 1>;
+	};
+
+	pm8550ve_die_temp {
+		reg = <PM8550VX_ADC5_GEN3_DIE_TEMP(5)>;
+		label = "pm8550ve_die_temp";
+		qcom,pre-scaling = <1 1>;
 	};
 
 	smb139x_1_smb_temp {
