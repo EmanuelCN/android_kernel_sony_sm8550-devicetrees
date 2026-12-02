@@ -9,6 +9,75 @@
 #include "pmk8550.dtsi"
 #include "pmr735d.dtsi"
 
+&pm8550vs_c {
+	status = "ok";
+};
+
+&pm8550ve_f {
+	status = "ok";
+};
+
+/* Kalama boards have a second PMR735D, on SID 0xb */
+&spmi_bus {
+	pmr735d_l: qcom,pmr735d@b {
+		compatible = "qcom,spmi-pmic";
+		reg = <0xb SPMI_USID>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		pmic-ecid@100 {
+			compatible = "qcom,pmic-ecid";
+			reg = <0x100>;
+			qcom,pmic-name = "pmr735d_l";
+		};
+
+		pmr735d_l_tz: pmr735d-l-temp-alarm@a00 {
+			compatible = "qcom,spmi-temp-alarm";
+			reg = <0xa00>;
+			interrupts = <0xb 0xa 0x0 IRQ_TYPE_EDGE_BOTH>;
+			#thermal-sensor-cells = <0>;
+		};
+
+		pmr735d_l_gpios: pinctrl@8800 {
+			compatible = "qcom,pmr735d-gpio";
+			reg = <0x8800>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+		};
+	};
+};
+
+&thermal_zones {
+	pmr735d_l_temp_alarm: pmr735d_l_tz {
+		polling-delay-passive = <100>;
+		polling-delay = <0>;
+		thermal-governor = "step_wise";
+		thermal-sensors = <&pmr735d_l_tz>;
+
+		trips {
+			pmr735d_l_trip0: trip0 {
+				temperature = <95000>;
+				hysteresis = <0>;
+				type = "passive";
+			};
+
+			pmr735d_l_trip1: trip1 {
+				temperature = <115000>;
+				hysteresis = <0>;
+				type = "passive";
+			};
+
+			pmr735d_l_trip2: trip2 {
+				temperature = <145000>;
+				hysteresis = <0>;
+				type = "critical";
+			};
+		};
+	};
+};
+
 &pm8550vs_d {
 	status = "ok";
 };
