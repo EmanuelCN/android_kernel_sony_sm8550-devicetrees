@@ -35,9 +35,11 @@ endif
 
 
 ifeq ($(CONFIG_ARCH_KALAMA),y)
-dtbo-y += nxp/kalama-nfc.dtbo \
+# NFC pin states of the ST overlays, which leave out the firmware download
+# GPIO of the NXP ones, and the NXP controller of the QRD board overlays
+dtbo-y += st/kalama-nfc.dtbo \
+	st/kalama-v2-nfc.dtbo \
 	nxp/kalama-nfc-qrd.dtbo \
-	nxp/kalama-v2-nfc.dtbo \
 	nxp/kalama-v2-nfc-qrd.dtbo
 endif
 
