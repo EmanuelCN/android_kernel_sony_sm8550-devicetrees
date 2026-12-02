@@ -156,3 +156,8 @@
 	};
 };
 
+
+/* PAR (PWLE) firmware of the pdx234 product instead of the stock A2H one */
+&cs40l25a {
+	cirrus,fw-id-remap = <0x1400CF>;
+};
