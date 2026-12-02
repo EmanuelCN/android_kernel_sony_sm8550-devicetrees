@@ -14,8 +14,10 @@ dtbo-y += pineapple-eva.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_KALAMA), y)
+ifneq ($(CONFIG_MACH_SONY_DEVICE), y)
 dtbo-y += trustedvm-kalama-eva-mtp.dtbo \
 	trustedvm-kalama-eva-qrd.dtbo
+endif
 endif
 
 endif
