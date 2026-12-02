@@ -424,6 +424,22 @@
 };
 
 &thermal_zones {
+	/*
+	 * pm8550.dtsi polls the PM8550 BCL zones every 50 ms while they
+	 * mitigate, which is the Sun setting; Kalama uses 100 ms.
+	 */
+	pm8550-bcl-lvl0 {
+		polling-delay-passive = <100>;
+	};
+
+	pm8550-bcl-lvl1 {
+		polling-delay-passive = <100>;
+	};
+
+	pm8550-bcl-lvl2 {
+		polling-delay-passive = <100>;
+	};
+
 	pm8010m_tz {
 		polling-delay-passive = <100>;
 		polling-delay = <0>;
