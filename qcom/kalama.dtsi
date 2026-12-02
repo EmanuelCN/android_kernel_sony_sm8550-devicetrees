@@ -2353,25 +2353,16 @@
 	};
 
 	soc-sleep-stats@c3f0000 {
-		compatible = "qcom,rpmh-sleep-stats";
+		compatible = "qcom,rpmh-stats-v3";
 		reg = <0xc3f0000 0x400>;
-		qcom,drv-max = <0x14>;
+		qcom,qmp = <&aoss_qmp>;
 		ss-name = "modem", "adsp", "adsp_island",
 			  "cdsp", "apss";
-		mboxes = <&qmp_aop 0>;
-		mbox-names = "aop";
-		ddr-freq-update;
 	};
 
 	cluster-device {
 		compatible = "qcom,lpm-cluster-dev";
 		power-domains = <&CLUSTER_PD>;
-	};
-
-	subsystem-sleep-stats@c3f0000 {
-		compatible = "qcom,subsystem-sleep-stats";
-		reg = <0xc3f0000 0x400>;
-		ddr-freq-update;
 	};
 
 	tcsr: syscon@1fc0000 {
