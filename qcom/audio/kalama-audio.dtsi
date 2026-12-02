@@ -20,6 +20,10 @@
 	};
 };
 
+&adsp_loader {
+	status = "ok";
+};
+
 &remoteproc_adsp_glink {
 	audio_gpr: qcom,gpr {
 		compatible = "qcom,gpr";
