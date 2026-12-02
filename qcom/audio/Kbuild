@@ -61,6 +61,12 @@ dtbo-y += kera-audio.dtbo \
 
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+dtbo-y += kalama-audio.dtbo
+dtbo-$(CONFIG_MACH_SONY_PDX234) += sony/somc-yodo-audio-pdx234.dtbo
+dtbo-$(CONFIG_MACH_SONY_PDX237) += sony/somc-yodo-audio-pdx237.dtbo
+endif
+
  always-y    := $(dtb-y) $(dtbo-y)
  subdir-y    := $(dts-dirs)
  clean-files    := *.dtb *.dtbo

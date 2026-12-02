@@ -34,6 +34,13 @@ dtbo-y += nxp/montague-hsp-idp-nfc.dtbo
 endif
 
 
+ifeq ($(CONFIG_ARCH_KALAMA),y)
+dtbo-y += nxp/kalama-nfc.dtbo \
+	nxp/kalama-nfc-qrd.dtbo \
+	nxp/kalama-v2-nfc.dtbo \
+	nxp/kalama-v2-nfc-qrd.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo

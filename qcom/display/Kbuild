@@ -68,6 +68,12 @@ dtbo-$(CONFIG_ARCH_TUNA) += display/trustedvm-kera-sde-display-atp-overlay.dtbo 
 		display/trustedvm-kera-sde-display-rcm-overlay.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+dtbo-y += display/kalama-sde.dtbo
+dtbo-$(CONFIG_MACH_SONY_PDX234) += sony/kalama-sde-display-pdx234-overlay.dtbo
+dtbo-$(CONFIG_MACH_SONY_PDX237) += sony/kalama-sde-display-pdx237-overlay.dtbo
+endif
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo

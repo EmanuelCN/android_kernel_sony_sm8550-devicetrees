@@ -52,6 +52,11 @@ dtbo-y += kera-ese-rcm-wcn7750-ufs4.dtbo
 dtbo-y += kera-ese-rcm.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA),y)
+dtbo-y += kalama-ese-qrd.dtbo
+dtbo-y += kalama-v2-ese-qrd.dtbo
+endif
+
 always-y	:= $(dtb-y) $(dtbo-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb *.dtbo

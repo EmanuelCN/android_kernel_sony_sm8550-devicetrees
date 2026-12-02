@@ -26,6 +26,11 @@ ifeq ($(CONFIG_ARCH_SUN), y)
 		sun-mm-cdp-no-display-overlay.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+dtbo-y += hw_fence/kalama-hw-fence.dtbo \
+	kalama-mm-qrd-overlay.dtbo
+endif
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo

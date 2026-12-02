@@ -22,6 +22,11 @@ ifeq ($(CONFIG_ARCH_SM6150), y)
 dtbo-y += gpu/sm6150-gpu.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+dtbo-y += gpu/kalama-gpu.dtbo \
+	gpu/kalama-v2-gpu.dtbo
+endif
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo

@@ -4,6 +4,10 @@ ifeq ($(CONFIG_ARCH_SUN), y)
 include $(srctree)/$(src)/config/sun.mk
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+include $(srctree)/$(src)/config/kalama.mk
+endif
+
 always-y	:= $(dtbo-y) $(dtb-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb *.dtbo

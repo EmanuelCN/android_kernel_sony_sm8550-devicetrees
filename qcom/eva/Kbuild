@@ -20,6 +20,12 @@ endif
 
 endif
 
+ifeq ($(CONFIG_ARCH_KALAMA), y)
+ifneq ($(CONFIG_ARCH_QTI_VM), y)
+dtbo-y += kalama-eva.dtbo
+endif
+endif
+
 always-y	:= $(dtb-y) $(dtbo-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb *.dtbo
