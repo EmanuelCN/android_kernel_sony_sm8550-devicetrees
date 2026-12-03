@@ -1873,11 +1873,13 @@
 		operating-points-v2 = <&sdhc2_opp_table>;
 
 		qos0 {
+			mask = <0xf8>;
 			perf;
 			vote = <44>;
 		};
 
 		qos1 {
+			mask = <0x07>;
 			vote = <44>;
 		};
 	};
