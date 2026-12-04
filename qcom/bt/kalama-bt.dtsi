@@ -29,6 +29,7 @@
 			qcom,wl-reset-gpio = <&tlmm 80 0>; /* WL_EN */
 			qcom,bt-sw-ctrl-gpio = <&tlmm 82 0>; /* SW_CTRL */
 			mboxes = <&qmp_aop 0>;
+			qcom,qmp = <&aoss_qmp>;
 			qcom,bt-vdd18-aon-supply  = <&L15B>; /* BT VDD1.8 AON */
 			qcom,bt-vdd-dig-supply    = <&S4E>; /* BT LDO*/
 			qcom,bt-vdd-aon-supply    = <&S4E>; /* BT AON LDO*/
@@ -58,6 +59,7 @@
 			qcom,wl-reset-gpio = <&tlmm 80 0>; /* WL_EN */
 			qcom,bt-sw-ctrl-gpio = <&tlmm 82 0>; /* SW_CTRL */
 			mboxes = <&qmp_aop 0>;
+			qcom,qmp = <&aoss_qmp>;
 			qcom,bt-vdd-io-supply  = <&L15B>; /* BT VDD1.8 AON */
 			qcom,bt-vdd-aon-supply = <&S4E>;
 			qcom,bt-vdd-dig-supply = <&S4E>;
