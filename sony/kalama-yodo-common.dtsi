@@ -222,30 +222,6 @@
 			qcom,init-mode = <RPMH_REGULATOR_MODE_HPM>;
 		};
 	};
-
-	rpmh-regulator-ldob11 {
-		/delete-property/ proxy-supply;
-
-		L11B: pm_humu_l11: regulator-pm-humu-l11 {
-			/delete-property/ qcom,proxy-consumer-enable;
-		};
-	};
-
-	rpmh-regulator-ldob12 {
-		/delete-property/ proxy-supply;
-
-		L12B: pm_humu_l12: regulator-pm-humu-l12 {
-			/delete-property/ qcom,proxy-consumer-enable;
-		};
-	};
-
-	rpmh-regulator-ldob13 {
-		/delete-property/ proxy-supply;
-
-		L13B: pm_humu_l13: regulator-pm-humu-l13 {
-			/delete-property/ qcom,proxy-consumer-enable;
-		};
-	};
 };
 
 &pm_humu_bob1 {

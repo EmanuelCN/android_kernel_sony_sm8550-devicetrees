@@ -3409,6 +3409,7 @@
 #include "kalama-thermal.dtsi"
 #include "kalama-walt.dtsi"
 #include "kalama-gdsc.dtsi"
+#include "../sony/kalama-yodo-regulators.dtsi"
 #include "../sony/kalama-yodo-thermal.dtsi"
 
 &qupv3_se7_2uart {

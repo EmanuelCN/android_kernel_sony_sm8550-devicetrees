@@ -1,0 +1,26 @@
+/* An overlay cannot delete proxy votes defined in the base tree. */
+&apps_rsc_drv2 {
+	rpmh-regulator-ldob11 {
+		/delete-property/ proxy-supply;
+
+		regulator-pm-humu-l11 {
+			/delete-property/ qcom,proxy-consumer-enable;
+		};
+	};
+
+	rpmh-regulator-ldob12 {
+		/delete-property/ proxy-supply;
+
+		regulator-pm-humu-l12 {
+			/delete-property/ qcom,proxy-consumer-enable;
+		};
+	};
+
+	rpmh-regulator-ldob13 {
+		/delete-property/ proxy-supply;
+
+		regulator-pm-humu-l13 {
+			/delete-property/ qcom,proxy-consumer-enable;
+		};
+	};
+};
