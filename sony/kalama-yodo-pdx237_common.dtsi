@@ -5,6 +5,17 @@
 &soc {
 };
 
+&regulator_ocp_notifier {
+	/* The PM8010N supplies power the PDX234 telephoto module only. */
+	/delete-property/ periph-d40-supply;
+	/delete-property/ periph-d41-supply;
+	/delete-property/ periph-d42-supply;
+	/delete-property/ periph-d43-supply;
+	/delete-property/ periph-d44-supply;
+	/delete-property/ periph-d45-supply;
+	/delete-property/ periph-d46-supply;
+};
+
 /* GPIO_159 : NC */
  /* Follow QC */
 

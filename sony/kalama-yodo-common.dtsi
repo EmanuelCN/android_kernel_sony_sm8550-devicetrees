@@ -365,6 +365,16 @@
 	status = "okay";
 };
 
+&regulator_ocp_notifier {
+	/* Yodo does not use the QRD PMR735D-L supplies or PM8010M L4. */
+	/delete-property/ periph-bc3-supply;
+	/delete-property/ periph-bc4-supply;
+	/delete-property/ periph-bc5-supply;
+	/delete-property/ periph-bc6-supply;
+	/delete-property/ periph-bc7-supply;
+	/delete-property/ periph-c43-supply;
+};
+
 &pmk8550_gpios {
 
 	/* GPIO_1: ASSIGN3_THERM */
